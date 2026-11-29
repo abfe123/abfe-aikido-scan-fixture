@@ -1,0 +1,10 @@
+{
+  "name": "abfe-aikido-scan-fixture",
+  "version": "1.0.0",
+  "private": false,
+  "dependencies": {
+    "lodash": "4.17.15",
+    "minimist": "1.2.0",
+    "node-fetch": "2.6.0"
+  }
+}
